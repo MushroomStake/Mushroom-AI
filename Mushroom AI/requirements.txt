@@ -1,0 +1,6 @@
+torch
+transformers
+colorama
+mysql-connector-python
+datasets
+accelerate
